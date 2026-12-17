@@ -1,0 +1,9 @@
+.fd-node.fd-webhook-node {
+  --accent: #4f46e5;
+  --accent-soft: #eef2ff;
+}
+
+.fd-webhook-node .webhook-url {
+  -webkit-line-clamp: 1;
+  word-break: break-all;
+}

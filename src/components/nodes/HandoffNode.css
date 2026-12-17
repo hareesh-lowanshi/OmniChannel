@@ -1,0 +1,8 @@
+.fd-node.fd-handoff-node {
+  --accent: #f97316;
+  --accent-soft: #fff7ed;
+}
+
+.fd-handoff-node .handoff-message {
+  margin-bottom: 4px;
+}

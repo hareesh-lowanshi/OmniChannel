@@ -1,0 +1,8 @@
+.fd-node.fd-start-node {
+  --accent: #10b981;
+  --accent-soft: #ecfdf5;
+}
+
+.fd-start-node .start-chips {
+  margin-top: 0;
+}

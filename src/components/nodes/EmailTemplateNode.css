@@ -1,0 +1,8 @@
+.fd-node.fd-email-template-node {
+  --accent: #0e7490;
+  --accent-soft: #ecfeff;
+}
+
+.fd-email-template-node .tpl-params {
+  margin-top: 0;
+}

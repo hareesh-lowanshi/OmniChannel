@@ -1,0 +1,11 @@
+.fd-node.fd-notify-node {
+  --accent: #ea580c;
+  --accent-soft: #fff7ed;
+}
+
+.fd-notify-node .notify-title {
+  display: block;
+  margin-bottom: 2px;
+  color: #0a0a0a;
+  font-weight: 600;
+}

@@ -1,0 +1,8 @@
+.fd-node.fd-email-send-node {
+  --accent: #0891b2;
+  --accent-soft: #ecfeff;
+}
+
+.fd-email-send-node .email-text {
+  margin-top: 8px;
+}
