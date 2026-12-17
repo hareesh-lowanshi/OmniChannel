@@ -42,7 +42,7 @@ function Step({ number, title, isLast, children }) {
     <div className="relative">
       <div className="flex items-center gap-3">
         <span className="relative z-10 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#0A6BFB] text-[12px] font-semibold text-white">{number}</span>
-        <h2 className="text-[20px] font-semibold leading-none text-slate-900">{title}</h2>
+        <h2 className="text-[18px] font-semibold leading-none text-slate-900">{title}</h2>
       </div>
       {!isLast && <span className="absolute bottom-1 left-[11px] top-[30px] w-px bg-slate-200" />}
       <div className={`mt-3 pl-7 ${isLast ? "" : "pb-7"}`}>{children}</div>

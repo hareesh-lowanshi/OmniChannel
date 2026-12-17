@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useState } from "react";
 import toast from "react-hot-toast";
+import { Plus } from "lucide-react";
 
 import Sidebar from "../../components/Sidebar";
 import Header from "../../components/Header";
@@ -31,6 +32,7 @@ export default function Dispositions() {
   const [error, setError] = useState("");
   const [selectedId, setSelectedId] = useState(null);
   const [editing, setEditing] = useState(null); // disposition being edited
+  const [creating, setCreating] = useState(false); // mobile floating button ka modal
 
   // Fetches the list; never throws (errors go to the banner).
   // Keeps the current selection if it still exists, otherwise selects the first item.
@@ -97,11 +99,18 @@ export default function Dispositions() {
           <Header
             {...headerData}
             showAddContact={false}
+            showProfileOnMobile
             onOpenMobileNav={() => setShowNavDrawer(true)}
-            actions={<CreateDispositionButton onCreate={handleCreate} />}
+            actions={
+              // header button sirf desktop pe; mobile pe neeche floating button hai
+              <div className="hidden md:block">
+                <CreateDispositionButton onCreate={handleCreate} />
+              </div>
+            }
           />
 
-          <main className="min-h-0 flex-1 overflow-y-auto p-3 md:p-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+          {/* max-md:pb-24 => mobile pe floating button content ko na dhake */}
+          <main className="min-h-0 flex-1 overflow-y-auto p-3 max-md:pb-24 md:p-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
             {error && (
               <div
                 role="alert"
@@ -130,6 +139,19 @@ export default function Dispositions() {
           </main>
         </div>
       </div>
+
+      {/* mobile floating "Create Disposition" */}
+      <button
+        type="button"
+        onClick={() => setCreating(true)}
+        className="fixed bottom-4 right-4 z-30 flex h-10 items-center gap-1.5 rounded-xl bg-[#0A6BFB] px-4 text-[11px] font-semibold text-white shadow-[0_6px_16px_rgba(10,107,251,0.3)] transition active:bg-blue-700 md:hidden"
+      >
+        <Plus className="h-4 w-4" />
+        Create Disposition
+      </button>
+
+      {/* create (mobile) */}
+      <DispositionModal open={creating} onClose={() => setCreating(false)} onSubmit={handleCreate} />
 
       {/* edit */}
       <DispositionModal

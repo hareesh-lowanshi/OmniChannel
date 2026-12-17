@@ -114,11 +114,11 @@ export default function AprSummary({ summary = {}, loading = false }) {
           {tiles.map((t) => (
             <div key={t.label} className="min-w-0 rounded-lg bg-slate-50 px-3 py-3 md:px-4 md:py-3.5">
               {/* tile label: 400 / 14px (mobile) -> 16px (md) / #4E657F */}
-              <p className="truncate text-[13px] font-normal leading-[1.5] text-[#4E657F] md:text-[14px]">
+              <p className="truncate text-[12px] font-normal leading-[1.5] text-[#4E657F] md:text-[14px]">
                 {t.label}
               </p>
               {/* Figma: tile value 700 / 24px / lh 150% / #101010 */}
-              <p className="break-words text-[18px] font-semibold leading-[1.5] text-[#101010] md:text-[20px]">
+              <p className="break-words text-[16px] font-semibold leading-[1.5] text-[#101010] md:text-[20px]">
                 {loading ? "—" : t.value ?? "—"}
               </p>
             </div>

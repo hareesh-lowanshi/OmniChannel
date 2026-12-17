@@ -163,7 +163,7 @@ export default function WhatsAppTemplates() {
             {error && (
               <div
                 role="alert"
-                className="flex items-center justify-between gap-3 rounded-lg border border-red-200 bg-red-50 px-3 py-2 text-[13px] leading-[1.5] text-red-600"
+                className="flex items-center justify-between gap-3 rounded-lg border border-red-200 bg-red-50 px-3 py-2 text-[11px] leading-[1.5] text-red-600"
               >
                 <span>{error}</span>
                 <button type="button" onClick={load} className="font-semibold hover:underline">

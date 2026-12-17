@@ -44,7 +44,7 @@ export default function ActivityFeedPanel({ items = [], live = true, loading = f
               </div>
 
               {/* title: 500, 14px, lh 20px, ls -0.6%, #0A0A0A */}
-              <p className="mt-1.5 text-[13px] font-medium leading-5 tracking-[-0.006em] text-[#0A0A0A] md:text-[14px]">
+              <p className="mt-1.5 text-[12px] font-medium leading-5 tracking-[-0.006em] text-[#0A0A0A] md:text-[14px]">
                 {item.title}
               </p>
 

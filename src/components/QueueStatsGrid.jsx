@@ -29,10 +29,10 @@ export default function QueueStatsGrid({ stats = {}, loading = false }) {
         {tiles.map(({ key, label, tone }) => (
           <div key={key} className="min-w-0 rounded-lg bg-slate-50 px-3 py-2.5 md:px-4 md:py-3">
             {/* label: 400 / 14px (mobile) -> 16px (md) / lh 150% / #4E657F */}
-            <p className="truncate text-[13px] font-normal leading-[1.5] text-[#4E657F] md:text-[14px]">{label}</p>
+            <p className="truncate text-[12px] font-normal leading-[1.5] text-[#4E657F] md:text-[14px]">{label}</p>
             {/* value: 700 / 18px (mobile) -> 24px (md) / lh 150% / #101010 */}
             <p
-              className={`mt-0.5 break-words text-[18px] font-semibold leading-[1.5] md:text-[20px] ${
+              className={`mt-0.5 break-words text-[16px] font-semibold leading-[1.5] md:text-[20px] ${
                 toneClass[tone] ?? "text-[#101010]"
               }`}
             >

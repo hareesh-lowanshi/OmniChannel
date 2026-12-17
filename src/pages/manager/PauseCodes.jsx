@@ -107,7 +107,7 @@ export default function PauseCodes() {
               {error && (
                 <div
                   role="alert"
-                  className="mt-3 flex items-center justify-between gap-3 rounded-lg border border-red-200 bg-red-50 px-3 py-2 text-[12px] text-red-600"
+                  className="mt-3 flex items-center justify-between gap-3 rounded-lg border border-red-200 bg-red-50 px-3 py-2 text-[11px] text-red-600"
                 >
                   <span>{error}</span>
                   <button type="button" onClick={() => load()} className="font-semibold hover:underline">
@@ -136,7 +136,7 @@ export default function PauseCodes() {
       <button
         type="button"
         onClick={() => setCreating(true)}
-        className="fixed bottom-4 right-4 z-30 flex h-10 items-center gap-1.5 rounded-xl bg-[#0A6BFB] px-4 text-[13px] font-semibold text-white shadow-[0_6px_16px_rgba(10,107,251,0.3)] transition active:bg-blue-700 md:hidden"
+        className="fixed bottom-4 right-4 z-30 flex h-10 items-center gap-1.5 rounded-xl bg-[#0A6BFB] px-4 text-[12px] font-semibold text-white shadow-[0_6px_16px_rgba(10,107,251,0.3)] transition active:bg-blue-700 md:hidden"
       >
         <Plus className="h-4 w-4" />
         Create Pause Code

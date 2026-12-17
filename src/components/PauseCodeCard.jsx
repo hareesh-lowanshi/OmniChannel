@@ -24,7 +24,7 @@ export default function PauseCodeCard({ pauseCode, onEdit, onDelete }) {
     <div className="flex min-h-[175.25px] flex-col gap-2 rounded-[12.75px] border border-black/10 bg-white p-[14px]">
       {/* name + status badge */}
       <div className="flex items-start justify-between gap-2">
-        <h3 className="truncate text-[15px] font-medium leading-6 tracking-normal text-[#101010] md:text-[16px]">
+        <h3 className="truncate text-[14px] font-medium leading-6 tracking-normal text-[#101010] md:text-[16px]">
           {name}
         </h3>
         <span

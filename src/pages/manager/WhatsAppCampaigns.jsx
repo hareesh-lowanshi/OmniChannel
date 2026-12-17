@@ -10,7 +10,7 @@ import CampaignPanel from "../../components/CampaignPanel";
 import { getWaTemplates, getBroadcastCampaigns, createBroadcastCampaign } from "../../services/api";
 import { mapWaTemplates, mapBroadcastCampaigns, toCampaignPayload } from "../../utils/whatsappCampaigns";
 
-const TITLE_CLASS = "truncate font-['Archivo'] text-[14px] font-medium leading-6 tracking-normal text-black md:text-[18px]";
+const TITLE_CLASS = "truncate font-['Archivo'] text-[14px] font-semibold leading-6 tracking-normal text-black md:text-[18px]";
 const headerData = {
   title: "WhatsApp Campaigns",
   subtitle: "Sync WhatsApp templates, create broadcasts, and track delivery.",

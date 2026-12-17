@@ -297,9 +297,11 @@ export default function MobileNavDrawer({
             </div>
           </div>
 
-          <div className="mt-3">
-            <AgentStatusBar layout="stacked" {...statusBarProps} />
-          </div>
+          {getRole() === "agent" && (
+  <div className="mt-3">
+    <AgentStatusBar layout="stacked" {...statusBarProps} />
+  </div>
+)}
         </div>
       </div>
     </div>,
